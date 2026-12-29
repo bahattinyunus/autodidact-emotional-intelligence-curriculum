@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# Autodidact-EQ-Curriculum 🧠🎓
 
 > **Kendi Kendine Öğrenenler İçin Yapılandırılmış, Çok Katmanlı Duygusal Zeka (EQ) Müfredatı**
